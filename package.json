@@ -10,22 +10,21 @@
   },
   "dependencies": {
     "autoprefixer": "^10.4.17",
-    "next": "14.2.3",
-    "nodemailer": "^7.0.9",
+    "next": "14.2.35",
+    "nodemailer": "^10.6.2",
     "postcss": "^8.4.33",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "react-icons": "^5.0.1",
-    "tailwindcss": "^3.4.1",
-    "vercel": "^48.2.9"
+    "tailwindcss": "^3.4.1"
   },
   "devDependencies": {
     "@types/node": "^20.11.5",
-    "@types/nodemailer": "^7.0.2",
+    "@types/nodemailer": "^8.0.2",
     "@types/react": "^18.2.48",
     "@types/react-dom": "^18.2.18",
     "eslint": "^8.56.0",
-    "eslint-config-next": "14.2.3",
+    "eslint-config-next": "14.2.35",
     "next-sitemap": "^4.2.3",
     "typescript": "^5.3.3"
   }

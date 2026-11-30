@@ -14,7 +14,9 @@ const nextConfig = {
   reactStrictMode: true,
   swcMinify: true,
   compiler: {
-    removeConsole: process.env.NODE_ENV === 'production',
+    // Strip debug logging in production but keep error/warn/info so server-side contact-form diagnostics
+    // (no personal data is logged) reach the Vercel logs.
+    removeConsole: process.env.NODE_ENV === 'production' ? { exclude: ['error', 'warn', 'info'] } : false,
   },
   experimental: {
     optimizePackageImports: ['react-icons'],

@@ -33,6 +33,8 @@ export default function Home() {
         body: JSON.stringify({
           ...formData,
           formType: "Consultation Request",
+          // Spam honeypot: hidden from people, often auto-filled by bots (checked server-side).
+          website: ((e.currentTarget as HTMLFormElement).elements.namedItem("website") as HTMLInputElement | null)?.value || "",
         }),
       });
 
@@ -580,6 +582,11 @@ export default function Home() {
             </p>
           </div>
           <form onSubmit={handleSubmit} className="space-y-6">
+            {/* Spam honeypot - visually hidden (off-screen), skipped by keyboard and screen readers */}
+            <div aria-hidden="true" style={{ position: "absolute", left: "-10000px", top: "auto", width: "1px", height: "1px", overflow: "hidden" }}>
+              <label htmlFor="website">Leave this field empty</label>
+              <input type="text" id="website" name="website" tabIndex={-1} autoComplete="off" defaultValue="" />
+            </div>
             <div className="grid md:grid-cols-2 gap-6">
               <div>
                 <label htmlFor="firstName" className="block text-sm font-semibold text-black mb-2">
