@@ -12,7 +12,6 @@ const nextConfig = {
   compress: true,
   poweredByHeader: false,
   reactStrictMode: true,
-  swcMinify: true,
   compiler: {
     // Strip debug logging in production but keep error/warn/info so server-side contact-form diagnostics
     // (no personal data is logged) reach the Vercel logs.
