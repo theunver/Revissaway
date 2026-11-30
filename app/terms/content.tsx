@@ -1,16 +1,16 @@
 // Terms of Use – DRAFT v3 for owner review (conservative wording; no solicitor review, no compliance claim).
 // NOT legally approved. Internal notes (Parts C/D) are not shown. Every unresolved item is a
-// <Pending> / <Proposed> marker. REVIEW:legal (both languages).
-import { ContactBox, H3, List, Para, Pending, Proposed } from "@/components/legal/LegalDoc";
+// Operational and contractual assertions require factual confirmation before Production approval.
+import { ContactBox, H3, List, Para } from "@/components/legal/LegalDoc";
 
 export function TermsEN() {
   return (
     <>
       <H3>1. About us and these terms</H3>
       <Para>
-        1.1 This website and the RevissaWay coordination service are operated by{" "}
-        <Pending>legal name, ABN and business-name registration</Pending> trading as RevissaWay (&ldquo;RevissaWay&rdquo;,
-        &ldquo;we&rdquo;, &ldquo;us&rdquo;), based in Victoria, Australia.
+        1.1 This website and coordination service are operated by Mehmet Ali Ünver, an Australian sole trader
+        (ABN 35 671 586 707), using RevissaWay as the name of the website and service (&ldquo;RevissaWay&rdquo;,
+        &ldquo;we&rdquo;, &ldquo;us&rdquo;).
       </Para>
       <Para>
         1.2 These terms apply when you use this website or ask us to help you with an enquiry. Please read them together
@@ -36,8 +36,8 @@ export function TermsEN() {
           enquiry (see Privacy Policy section 5);
         </li>
         <li>
-          pass the provider&apos;s assessment, treatment proposal and quotation on to you{" "}
-          <Pending>whether quotations are passed on unchanged</Pending>.
+          help communicate the provider&apos;s assessment, treatment proposal and quotation to you. Check all quotation
+          details directly with the provider before accepting.
         </li>
       </List>
       <List>
@@ -74,12 +74,14 @@ export function TermsEN() {
         4.1 <strong>Our service to you.</strong> We do not charge you for our coordination service.
       </Para>
       <Para>
-        4.2 <strong>Referral commission.</strong> RevissaWay may receive a commission (referral fee) from a provider{" "}
-        <Pending>when the commission is payable</Pending>. We will tell you this, and that the provider is the source of
-        the payment, before we share your information with that provider and before you decide to proceed.
+        4.2 <strong>Referral commission.</strong> RevissaWay may receive a referral fee from a healthcare provider
+        under its separate commercial arrangement with us. Any such payment is from the provider, not a medical fee
+        charged by us to you. We disclose the existence of this relationship before you decide to proceed.
       </Para>
       <Para>
-        <Pending>whether the commission is included in the price the provider quotes you</Pending>
+        A provider&apos;s quotation may reflect its own business costs and arrangements. We do not represent that a
+        referral fee is included in or excluded from a quoted price. Ask the provider for the full written cost
+        breakdown before agreeing to treatment.
       </Para>
       <Para>
         4.3 <strong>Paying for treatment.</strong> Treatment (and any package the provider offers) is quoted by the
@@ -142,9 +144,9 @@ export function TermsEN() {
 
       <H3>9. Website content and intellectual property</H3>
       <Para>
-        9.1 Website content is owned by RevissaWay or used with permission from its owners. You may view it for personal
-        use but may not copy or reuse it commercially without permission.{" "}
-        <Pending>licences for provider-supplied images and videos</Pending>
+        9.1 The website may contain material owned by us or by third parties, including healthcare providers.
+        Rights in third-party images and videos remain with their respective owners. You may view content for
+        personal use but must not copy or commercially reuse it without the applicable rights holder&apos;s permission.
       </Para>
       <Para>
         9.2 Links to other websites (for example WhatsApp or YouTube) are provided for convenience; those sites have their
@@ -188,7 +190,7 @@ export function TermsEN() {
 
       <H3>14. Contact</H3>
       <Para>
-        RevissaWay (phone and WhatsApp: +61 481 334 272; postal address: <Pending>postal address, if any</Pending>)
+        RevissaWay (phone and WhatsApp: +61 481 334 272; contact by email or WhatsApp)
       </Para>
       <ContactBox />
     </>
@@ -200,9 +202,9 @@ export function TermsTR() {
     <>
       <H3>1. Biz kimiz ve bu şartlar</H3>
       <Para>
-        1.1 Bu web sitesi ve RevissaWay koordinasyon hizmeti, Victoria, Avustralya merkezli olarak RevissaWay adıyla
-        faaliyet gösteren <Pending>yasal ad, ABN ve iş adı kaydı</Pending> (&ldquo;RevissaWay&rdquo;, &ldquo;biz&rdquo;)
-        tarafından işletilmektedir.
+        1.1 Bu web sitesi ve koordinasyon hizmeti, Avustralya&apos;da şahıs işletmesi sahibi Mehmet Ali Ünver
+        (ABN 35 671 586 707) tarafından, RevissaWay web sitesi ve hizmet adı kullanılarak işletilmektedir
+        (&ldquo;RevissaWay&rdquo;, &ldquo;biz&rdquo;).
       </Para>
       <Para>
         1.2 Bu şartlar, bu web sitesini kullandığınızda veya bir talebiniz için bizden yardım istediğinizde geçerlidir.
@@ -228,8 +230,8 @@ export function TermsTR() {
           paylaşırız (Gizlilik Politikası 5. bölüm);
         </li>
         <li>
-          sağlayıcının değerlendirmesini, tedavi önerisini ve fiyat teklifini size iletiriz{" "}
-          <Pending>tekliflerin değiştirilmeden iletilip iletilmediği</Pending>.
+          sağlayıcının değerlendirmesini, tedavi önerisini ve fiyat teklifini size iletmeye yardımcı oluruz.
+          Teklifi kabul etmeden önce tüm ayrıntıları doğrudan sağlayıcıyla doğrulayın.
         </li>
       </List>
       <List>
@@ -266,12 +268,15 @@ export function TermsTR() {
         4.1 <strong>Size sunduğumuz hizmet.</strong> Koordinasyon hizmetimiz için sizden ücret almayız.
       </Para>
       <Para>
-        4.2 <strong>Yönlendirme komisyonu.</strong> RevissaWay bir sağlayıcıdan komisyon (yönlendirme ücreti) alabilir{" "}
-        <Pending>komisyonun hangi durumda ödendiği</Pending>. Bilgilerinizi o sağlayıcıyla paylaşmadan ve devam etmeye
-        karar vermeden önce bunu ve ödemenin sağlayıcı tarafından yapıldığını size bildiririz.
+        4.2 <strong>Yönlendirme komisyonu.</strong> RevissaWay, sağlık hizmeti sağlayıcısıyla yaptığı ayrı ticari
+        anlaşma kapsamında yönlendirme ücreti alabilir. Böyle bir ödeme, size tarafımızdan kesilen tıbbi hizmet
+        bedeli değil, sağlayıcının bize yaptığı ödemedir. Devam etmeye karar vermeden önce bu ilişkinin varlığını
+        açıklarız.
       </Para>
       <Para>
-        <Pending>komisyonun sağlayıcının size verdiği fiyata dahil olup olmadığı</Pending>
+        Sağlayıcının teklifi kendi işletme maliyetlerini ve ticari düzenlemelerini yansıtabilir. Yönlendirme
+        ücretinin teklif edilen fiyata dahil olduğunu veya olmadığını garanti etmiyoruz. Tedaviyi kabul etmeden
+        önce tüm masrafları gösteren yazılı fiyat dökümünü sağlayıcıdan isteyin.
       </Para>
       <Para>
         4.3 <strong>Tedavi ödemesi.</strong> Tedavi (ve sağlayıcının sunduğu her türlü paket) için fiyatı sağlayıcı verir
@@ -342,9 +347,9 @@ export function TermsTR() {
 
       <H3>9. Web sitesi içeriği ve fikri mülkiyet</H3>
       <Para>
-        9.1 Web sitesi içeriği RevissaWay&apos;e aittir veya sahiplerinin izniyle kullanılmaktadır. İçeriği kişisel
-        kullanım için görüntüleyebilirsiniz; izin almadan kopyalayamaz veya ticari amaçla kullanamazsınız.{" "}
-        <Pending>sağlayıcı tarafından verilen görsel ve videoların lisansları</Pending>
+        9.1 Web sitesinde bize veya sağlık hizmeti sağlayıcıları dahil üçüncü taraflara ait içerikler bulunabilir.
+        Üçüncü taraf görsel ve videolarının hakları ilgili sahiplerine aittir. İçeriği kişisel amaçla
+        görüntüleyebilirsiniz; hak sahibinin izni olmadan kopyalayamaz veya ticari amaçla kullanamazsınız.
       </Para>
       <Para>
         9.2 Diğer web sitelerine (örneğin WhatsApp veya YouTube) verilen bağlantılar kolaylık amaçlıdır; bu sitelerin kendi
@@ -389,7 +394,7 @@ export function TermsTR() {
 
       <H3>14. İletişim</H3>
       <Para>
-        RevissaWay (telefon ve WhatsApp: +61 481 334 272; posta adresi: <Pending>varsa posta adresi</Pending>)
+        RevissaWay (telefon ve WhatsApp: +61 481 334 272; e-posta veya WhatsApp üzerinden iletişim)
       </Para>
       <ContactBox />
     </>
