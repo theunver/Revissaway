@@ -48,7 +48,7 @@ const translations = {
     
     // Footer
     'footer.title': 'Your Bridge to Wellness',
-    'footer.description': 'Discover trusted access to world-class cosmetic, hair transplant, and dental aesthetic clinics in Turkey — with RevissaWay connecting Australia, New Zealand, and Turkey through certified medical partnerships.',
+    'footer.description': 'Explore cosmetic, hair transplant and dental aesthetic treatment options in Turkey — with RevissaWay connecting patients from Australia and New Zealand with independent clinics in Turkey.',
     'footer.consultation': 'Book Your Free Consultation',
     'footer.address': 'ADDRESS',
     'footer.phone': 'PHONE',
@@ -56,11 +56,11 @@ const translations = {
     'footer.copyright': '© 2025 RevissaWay | All rights reserved.',
     
     // Home Page
-    'home.hero.title': 'Your Bridge to Turkey\'s Most Trusted Hair & Aesthetic Experts',
-    'home.hero.subtitle': 'RevissaWay connects patients from Australia and New Zealand with accredited clinics in Turkey — offering world-class quality, expert surgeons, and transparent coordination.',
+    'home.hero.title': 'Your Bridge to Hair & Aesthetic Experts in Turkey',
+    'home.hero.subtitle': 'RevissaWay connects patients from Australia and New Zealand with independent clinics in Turkey — offering personal support and transparent coordination.',
     'home.hero.cta': 'Book Free Consultation',
     'home.whyTurkey.title': 'Why Turkey?',
-    'home.whyTurkey.description': 'RevissaWay is a trusted health tourism brand that works in collaboration with internationally accredited and licensed medical and aesthetic clinics across Turkey. RevissaWay does not provide medical treatment directly; it acts solely as a professional intermediary, ensuring that patients are connected only with certified hospitals, surgical centers, and clinics specialized in dental and aesthetic care. Through these partnerships, patients gain access to qualified physicians, experienced surgeons, and multidisciplinary healthcare teams. This network combines world-class clinical expertise, evidence-based medical practices, advanced technology, and genuine Turkish hospitality — providing patients with a safe, transparent, and professionally coordinated treatment journey from their initial consultation to full recovery.',
+    'home.whyTurkey.description': 'RevissaWay is a health tourism coordination service that works with independent medical and aesthetic clinics across Turkey. RevissaWay does not provide medical treatment directly; it acts solely as an intermediary, connecting patients with hospitals, surgical centers, and clinics that offer dental and aesthetic care. Through these partnerships, patients can access physicians, surgeons, and multidisciplinary healthcare teams, together with genuine Turkish hospitality. Every procedure carries risks, which the treating provider will explain.',
     'home.services.title': 'Our Services',
     'home.services.hairTransplant.title': 'Hair Transplant',
     'home.services.hairTransplant.description': 'Advanced FUE, DHI, and Sapphire techniques with natural-looking results.',
@@ -102,19 +102,19 @@ const translations = {
     'home.contact.success': '✅ Thank you, your consultation request has been received.',
     'home.contact.error': 'Sorry, an error occurred. Please try again.',
     'home.contact.whatsapp': 'Chat on WhatsApp',
-    'home.contact.privacy': 'We respect your privacy. Your information will not be shared with third parties.',
+    'home.contact.privacy': 'We handle your information as described in our Privacy Policy. We share it with a treatment provider only with your separate consent.',
     
     // About Page
     'about.title': 'About RevissaWay',
     'about.expertise.title': 'Expertise and Partnerships',
-    'about.expertise.description': 'RevissaWay collaborates with multiple accredited and licensed medical partners across Turkey — including Estego Turkey. We are not tied to any single institution; instead, we operate through a network of verified clinics that comply with national and international healthcare standards.',
+    'about.expertise.description': 'RevissaWay works with more than one independent medical partner across Turkey — including Estego Turkey. We are not tied to any single institution, and we tell you the name and location of the provider before you decide.',
     'about.expertise.multiplePartners': 'Multiple Partners',
-    'about.expertise.accreditedClinics': 'Accredited Clinics',
+    'about.expertise.accreditedClinics': 'Independent Clinics',
     'about.expertise.transparentCoordination': 'Transparent Coordination',
     'about.whyChoose.title': 'Why Choose RevissaWay',
     
     // Disclaimer
-    'disclaimer.text': 'RevissaWay provides organization and consultation services only. All medical procedures are the responsibility of accredited partner hospitals and licensed medical professionals in Turkey. Results may vary from person to person. Information on this website is for general informational purposes only and does not constitute medical advice.',
+    'disclaimer.text': 'RevissaWay provides organisation and coordination services only. All medical procedures are the responsibility of the independent hospitals, clinics and medical professionals in Turkey that provide them. Results vary from person to person. Information on this website is for general informational purposes only and does not constitute medical advice.',
   },
   tr: {
     // Navbar
@@ -132,7 +132,7 @@ const translations = {
     
     // Footer
     'footer.title': 'Sağlığınıza Köprü',
-    'footer.description': 'Türkiye\'deki dünya standartlarında kozmetik, saç ekimi ve diş estetiği kliniklerine güvenilir erişim keşfedin — RevissaWay, Avustralya, Yeni Zelanda ve Türkiye\'yi sertifikalı tıbbi ortaklıklar aracılığıyla birleştiriyor.',
+    'footer.description': 'Türkiye\'deki kozmetik, saç ekimi ve diş estetiği tedavi seçeneklerini keşfedin — RevissaWay, Avustralya ve Yeni Zelanda\'daki hastaları Türkiye\'deki bağımsız kliniklerle buluşturur.',
     'footer.consultation': 'Ücretsiz Görüşme Rezervasyonu',
     'footer.address': 'ADRES',
     'footer.phone': 'TELEFON',
@@ -140,11 +140,11 @@ const translations = {
     'footer.copyright': '© 2025 RevissaWay | Tüm hakları saklıdır.',
     
     // Home Page
-    'home.hero.title': 'Türkiye\'nin En Güvenilir Saç ve Estetik Uzmanlarına Köprünüz',
-    'home.hero.subtitle': 'RevissaWay, Avustralya ve Yeni Zelanda\'dan Türkiye\'deki akredite kliniklerle hastaları birleştiriyor — dünya standartlarında kalite, uzman cerrahlar ve şeffaf koordinasyon sunuyor.',
+    'home.hero.title': 'Türkiye\'deki Saç ve Estetik Uzmanlarına Köprünüz',
+    'home.hero.subtitle': 'RevissaWay, Avustralya ve Yeni Zelanda\'daki hastaları Türkiye\'deki bağımsız kliniklerle buluşturur — kişisel destek ve şeffaf koordinasyon sunar.',
     'home.hero.cta': 'Ücretsiz Görüşme Ayırt',
     'home.whyTurkey.title': 'Neden Türkiye?',
-    'home.whyTurkey.description': 'RevissaWay, Türkiye genelinde uluslararası akredite ve lisanslı tıbbi ve estetik kliniklerle işbirliği içinde çalışan güvenilir bir sağlık turizmi markasıdır.',
+    'home.whyTurkey.description': 'RevissaWay, Türkiye genelinde bağımsız tıbbi ve estetik kliniklerle çalışan bir sağlık turizmi koordinasyon hizmetidir. Doğrudan tıbbi tedavi sağlamaz; hastaları diş ve estetik bakım sunan hastaneler, cerrahi merkezler ve kliniklerle buluşturan bir aracıdır. Her işlemin riskleri vardır; bunları tedaviyi yapan sağlayıcı açıklar.',
     'home.services.title': 'Hizmetlerimiz',
     'home.services.hairTransplant.title': 'Saç Ekimi',
     'home.services.hairTransplant.description': 'Gelişmiş FUE, DHI ve Sapphire teknikleri ile doğal görünümlü sonuçlar.',
@@ -186,19 +186,19 @@ const translations = {
     'home.contact.success': '✅ Teşekkürler, görüşme talebiniz alındı.',
     'home.contact.error': 'Üzgünüz, bir hata oluştu. Lütfen tekrar deneyin.',
     'home.contact.whatsapp': 'WhatsApp ile Sohbet',
-    'home.contact.privacy': 'Gizliliğinize saygı duyuyoruz. Bilgileriniz üçüncü taraflarla paylaşılmayacaktır.',
+    'home.contact.privacy': 'Bilgilerinizi Gizlilik Politikamızda açıklandığı şekilde işleriz. Bilgilerinizi bir tedavi sağlayıcısıyla yalnızca ayrıca onay vermeniz halinde paylaşırız.',
     
     // About Page
     'about.title': 'RevissaWay Hakkında',
     'about.expertise.title': 'Uzmanlık ve Ortaklıklar',
-    'about.expertise.description': 'RevissaWay, Türkiye genelinde Estego Turkey dahil olmak üzere birçok akredite ve lisanslı tıbbi ortakla işbirliği yapmaktadır. Tek bir kuruma bağlı değiliz; bunun yerine, ulusal ve uluslararası sağlık standartlarına uygun doğrulanmış kliniklerden oluşan bir ağ aracılığıyla çalışıyoruz.',
+    'about.expertise.description': 'RevissaWay, Türkiye genelinde Estego Turkey dahil birden fazla bağımsız tıbbi ortakla çalışır. Tek bir kuruma bağlı değiliz ve karar vermeden önce sağlayıcının adını ve konumunu size bildiririz.',
     'about.expertise.multiplePartners': 'Çoklu Ortaklar',
-    'about.expertise.accreditedClinics': 'Akredite Klinikler',
+    'about.expertise.accreditedClinics': 'Bağımsız Klinikler',
     'about.expertise.transparentCoordination': 'Şeffaf Koordinasyon',
     'about.whyChoose.title': 'Neden RevissaWay\'i Seçmelisiniz',
     
     // Disclaimer
-    'disclaimer.text': 'RevissaWay yalnızca organizasyon ve danışmanlık hizmetleri sunmaktadır. Tüm tıbbi prosedürler, Türkiye\'deki akredite ortak hastaneler ve lisanslı tıp uzmanlarının sorumluluğundadır. Sonuçlar kişiden kişiye değişebilir. Bu web sitesindeki bilgiler yalnızca genel bilgilendirme amaçlıdır ve tıbbi tavsiye niteliği taşımaz.',
+    'disclaimer.text': 'RevissaWay yalnızca organizasyon ve koordinasyon hizmetleri sunar. Tüm tıbbi işlemler, bunları gerçekleştiren Türkiye\'deki bağımsız hastanelerin, kliniklerin ve sağlık profesyonellerinin sorumluluğundadır. Sonuçlar kişiden kişiye değişir. Bu web sitesindeki bilgiler yalnızca genel bilgilendirme amaçlıdır ve tıbbi tavsiye niteliği taşımaz.',
   },
   fr: {
     // Navbar
@@ -216,7 +216,7 @@ const translations = {
     
     // Footer
     'footer.title': 'Votre pont vers le bien-être',
-    'footer.description': 'Découvrez un accès fiable aux cliniques de cosmétique, greffe de cheveux et esthétique dentaire de classe mondiale en Turquie — avec RevissaWay connectant l\'Australie, la Nouvelle-Zélande et la Turquie grâce à des partenariats médicaux certifiés.',
+    'footer.description': 'Découvrez les options de chirurgie esthétique, de greffe de cheveux et d\'esthétique dentaire en Turquie — RevissaWay met en relation les patients d\'Australie et de Nouvelle-Zélande avec des cliniques indépendantes en Turquie.',
     'footer.consultation': 'Réservez votre consultation gratuite',
     'footer.address': 'ADRESSE',
     'footer.phone': 'TÉLÉPHONE',
@@ -224,11 +224,11 @@ const translations = {
     'footer.copyright': '© 2025 RevissaWay | Tous droits réservés.',
     
     // Home Page
-    'home.hero.title': 'Votre pont vers les experts les plus fiables en cheveux et esthétique de Turquie',
-    'home.hero.subtitle': 'RevissaWay connecte les patients d\'Australie et de Nouvelle-Zélande avec des cliniques accréditées en Turquie — offrant une qualité de classe mondiale, des chirurgiens experts et une coordination transparente.',
+    'home.hero.title': 'Votre pont vers les experts en cheveux et esthétique en Turquie',
+    'home.hero.subtitle': 'RevissaWay met en relation les patients d\'Australie et de Nouvelle-Zélande avec des cliniques indépendantes en Turquie — avec un accompagnement personnel et une coordination transparente.',
     'home.hero.cta': 'Réserver une consultation gratuite',
     'home.whyTurkey.title': 'Pourquoi la Turquie ?',
-    'home.whyTurkey.description': 'RevissaWay est une marque de tourisme médical de confiance qui travaille en collaboration avec des cliniques médicales et esthétiques accréditées et licenciées internationalement à travers la Turquie.',
+    'home.whyTurkey.description': 'RevissaWay est un service de coordination de tourisme médical qui travaille avec des cliniques médicales et esthétiques indépendantes à travers la Turquie. Chaque intervention comporte des risques, que le prestataire traitant vous expliquera.',
     'home.services.title': 'Nos services',
     'home.services.hairTransplant.title': 'Greffe de cheveux',
     'home.services.hairTransplant.description': 'Techniques avancées FUE, DHI et Sapphire avec des résultats naturels.',
@@ -270,19 +270,19 @@ const translations = {
     'home.contact.success': '✅ Merci, votre demande de consultation a été reçue.',
     'home.contact.error': 'Désolé, une erreur s\'est produite. Veuillez réessayer.',
     'home.contact.whatsapp': 'Chat sur WhatsApp',
-    'home.contact.privacy': 'Nous respectons votre vie privée. Vos informations ne seront pas partagées avec des tiers.',
+    'home.contact.privacy': 'Nous traitons vos informations comme décrit dans notre politique de confidentialité. Nous ne les partageons avec un prestataire de soins qu\'avec votre consentement distinct.',
     
     // About Page
     'about.title': 'À propos de RevissaWay',
     'about.expertise.title': 'Expertise et partenariats',
-    'about.expertise.description': 'RevissaWay collabore avec plusieurs partenaires médicaux accrédités et licenciés à travers la Turquie — y compris Estego Turkey. Nous ne sommes liés à aucune institution unique ; au lieu de cela, nous opérons à travers un réseau de cliniques vérifiées qui respectent les normes de soins de santé nationales et internationales.',
+    'about.expertise.description': 'RevissaWay travaille avec plusieurs partenaires médicaux indépendants en Turquie — dont Estego Turkey. Nous ne sommes liés à aucune institution unique et nous vous indiquons le nom et la localisation du prestataire avant votre décision.',
     'about.expertise.multiplePartners': 'Partenaires multiples',
-    'about.expertise.accreditedClinics': 'Cliniques accréditées',
+    'about.expertise.accreditedClinics': 'Cliniques indépendantes',
     'about.expertise.transparentCoordination': 'Coordination transparente',
     'about.whyChoose.title': 'Pourquoi choisir RevissaWay',
     
     // Disclaimer
-    'disclaimer.text': 'RevissaWay fournit uniquement des services d\'organisation et de consultation. Toutes les procédures médicales sont de la responsabilité des hôpitaux partenaires accrédités et des professionnels médicaux licenciés en Turquie. Les résultats peuvent varier d\'une personne à l\'autre. Les informations sur ce site web sont uniquement à des fins d\'information générale et ne constituent pas des conseils médicaux.',
+    'disclaimer.text': 'RevissaWay fournit uniquement des services d\'organisation et de coordination. Toutes les procédures médicales relèvent de la responsabilité des hôpitaux, cliniques et professionnels de santé indépendants en Turquie qui les réalisent. Les résultats varient d\'une personne à l\'autre. Les informations de ce site sont fournies à titre général et ne constituent pas un avis médical.',
   },
   es: {
     // Navbar
@@ -300,7 +300,7 @@ const translations = {
     
     // Footer
     'footer.title': 'Tu puente hacia el bienestar',
-    'footer.description': 'Descubre acceso confiable a clínicas de cosmética, trasplante de cabello y estética dental de clase mundial en Turquía — con RevissaWay conectando Australia, Nueva Zelanda y Turquía a través de asociaciones médicas certificadas.',
+    'footer.description': 'Descubre opciones de cirugía estética, trasplante de cabello y estética dental en Turquía — RevissaWay conecta a pacientes de Australia y Nueva Zelanda con clínicas independientes en Turquía.',
     'footer.consultation': 'Reserva tu consulta gratuita',
     'footer.address': 'DIRECCIÓN',
     'footer.phone': 'TELÉFONO',
@@ -308,11 +308,11 @@ const translations = {
     'footer.copyright': '© 2025 RevissaWay | Todos los derechos reservados.',
     
     // Home Page
-    'home.hero.title': 'Tu puente hacia los expertos más confiables en cabello y estética de Turquía',
-    'home.hero.subtitle': 'RevissaWay conecta pacientes de Australia y Nueva Zelanda con clínicas acreditadas en Turquía — ofreciendo calidad de clase mundial, cirujanos expertos y coordinación transparente.',
+    'home.hero.title': 'Tu puente hacia expertos en cabello y estética en Turquía',
+    'home.hero.subtitle': 'RevissaWay conecta a pacientes de Australia y Nueva Zelanda con clínicas independientes en Turquía — con apoyo personal y coordinación transparente.',
     'home.hero.cta': 'Reservar consulta gratuita',
     'home.whyTurkey.title': '¿Por qué Turquía?',
-    'home.whyTurkey.description': 'RevissaWay es una marca de turismo médico de confianza que trabaja en colaboración con clínicas médicas y estéticas acreditadas y licenciadas internacionalmente en toda Turquía.',
+    'home.whyTurkey.description': 'RevissaWay es un servicio de coordinación de turismo médico que trabaja con clínicas médicas y estéticas independientes en toda Turquía. Todo procedimiento conlleva riesgos, que el proveedor tratante le explicará.',
     'home.services.title': 'Nuestros servicios',
     'home.services.hairTransplant.title': 'Trasplante de cabello',
     'home.services.hairTransplant.description': 'Técnicas avanzadas FUE, DHI y Sapphire con resultados naturales.',
@@ -354,19 +354,19 @@ const translations = {
     'home.contact.success': '✅ Gracias, tu solicitud de consulta ha sido recibida.',
     'home.contact.error': 'Lo sentimos, ocurrió un error. Por favor intenta de nuevo.',
     'home.contact.whatsapp': 'Chat en WhatsApp',
-    'home.contact.privacy': 'Respetamos tu privacidad. Tu información no será compartida con terceros.',
+    'home.contact.privacy': 'Tratamos tu información como se describe en nuestra Política de Privacidad. Solo la compartimos con un proveedor de tratamiento con tu consentimiento por separado.',
     
     // About Page
     'about.title': 'Acerca de RevissaWay',
     'about.expertise.title': 'Experiencia y asociaciones',
-    'about.expertise.description': 'RevissaWay colabora con múltiples socios médicos acreditados y licenciados en toda Turquía — incluyendo Estego Turkey. No estamos vinculados a una sola institución; en su lugar, operamos a través de una red de clínicas verificadas que cumplen con los estándares de atención médica nacionales e internacionales.',
+    'about.expertise.description': 'RevissaWay trabaja con varios socios médicos independientes en Turquía — incluido Estego Turkey. No estamos vinculados a una sola institución y te indicamos el nombre y la ubicación del proveedor antes de que decidas.',
     'about.expertise.multiplePartners': 'Múltiples socios',
-    'about.expertise.accreditedClinics': 'Clínicas acreditadas',
+    'about.expertise.accreditedClinics': 'Clínicas independientes',
     'about.expertise.transparentCoordination': 'Coordinación transparente',
     'about.whyChoose.title': 'Por qué elegir RevissaWay',
     
     // Disclaimer
-    'disclaimer.text': 'RevissaWay proporciona únicamente servicios de organización y consultoría. Todos los procedimientos médicos son responsabilidad de hospitales socios acreditados y profesionales médicos licenciados en Turquía. Los resultados pueden variar de persona a persona. La información en este sitio web es únicamente para fines informativos generales y no constituye consejo médico.',
+    'disclaimer.text': 'RevissaWay proporciona únicamente servicios de organización y coordinación. Todos los procedimientos médicos son responsabilidad de los hospitales, clínicas y profesionales sanitarios independientes en Turquía que los realizan. Los resultados varían de una persona a otra. La información de este sitio web es solo informativa y no constituye consejo médico.',
   },
 };
 

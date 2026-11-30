@@ -3,9 +3,12 @@
 import { FaWhatsapp, FaInstagram, FaFacebookF } from "react-icons/fa";
 import Image from "next/image";
 import { useLanguage } from "@/contexts/LanguageContext";
+import { useConsent } from "@/contexts/ConsentContext";
 
 export default function Footer() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
+  const { openSettings } = useConsent();
+  const tr = language === 'tr';
   
   return (
     <footer className="bg-gradient-to-b from-white to-[#f5e9cc] px-4 py-8 md:px-8 md:py-12 text-[#3a3a3a] font-sans pb-16">
@@ -94,11 +97,20 @@ export default function Footer() {
           >
             About RevissaWay
           </a>
+          <span className="text-xs text-gray-400">|</span>
+          <button
+            type="button"
+            onClick={openSettings}
+            className="text-xs text-[#9B7E3E] hover:underline transition-colors"
+          >
+            {tr ? 'Gizlilik ayarları' : 'Privacy settings'}
+          </button>
         </div>
         
         <p className="text-xs text-gray-500 mt-6">
-          RevissaWay is not a medical provider. It connects patients with accredited clinics in Türkiye. 
-          All medical procedures are performed by licensed partner clinics.
+          {tr
+            ? 'RevissaWay bir sağlık hizmeti sağlayıcısı değildir. Hastaları, tüm tıbbi işlemleri gerçekleştiren Türkiye\'deki bağımsız sağlık hizmeti sağlayıcılarıyla buluşturur.'
+            : 'RevissaWay is not a medical provider. It connects patients with independent healthcare providers in Türkiye, which perform all medical procedures.'}
         </p>
       </div>
     </footer>

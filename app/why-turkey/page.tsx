@@ -23,7 +23,7 @@ export default function WhyTurkeyPage() {
             Why Turkey?
           </h1>
           <p className="mt-4 max-w-2xl text-lg md:text-xl">
-            Discover why thousands choose Turkey for world-class aesthetics and care
+            Discover why many patients consider Turkey for aesthetic, hair and dental treatment
           </p>
         </div>
       </div>
@@ -46,13 +46,13 @@ export default function WhyTurkeyPage() {
           {/* Text Content */}
           <div className="space-y-6">
             <h2 className="text-3xl font-bold text-gray-900 mb-4">
-              World-Class Medical Excellence
+              Medical Care in Turkey
             </h2>
             <p className="text-gray-700 leading-relaxed text-lg">
-              RevissaWay is a trusted health tourism brand that works in collaboration with internationally accredited and licensed medical and aesthetic clinics across Turkey. RevissaWay does not provide medical treatment directly; it acts solely as a professional intermediary, ensuring that patients are connected only with certified hospitals, surgical centers, and clinics specialized in dental and aesthetic care.
+              RevissaWay is a health tourism coordination service that works with independent medical and aesthetic clinics across Turkey. RevissaWay does not provide medical treatment directly; it acts solely as an intermediary, connecting patients with hospitals, surgical centers, and clinics that offer dental and aesthetic care.
             </p>
             <p className="text-gray-700 leading-relaxed text-lg">
-              Through these partnerships, patients gain access to qualified physicians, experienced surgeons, and multidisciplinary healthcare teams. This network combines world-class clinical expertise, evidence-based medical practices, advanced technology, and genuine Turkish hospitality — providing patients with a safe, transparent, and professionally coordinated treatment journey from their initial consultation to full recovery.
+              Through these partnerships, patients can access physicians, surgeons, and multidisciplinary healthcare teams, together with genuine Turkish hospitality. We aim to make every step transparent and well coordinated, from the initial consultation to your return home. Every procedure carries risks, which the treating provider will explain.
             </p>
           </div>
         </div>
@@ -65,14 +65,14 @@ export default function WhyTurkeyPage() {
               Comprehensive Care Journey in Turkey
             </h2>
             <p className="text-gray-700 leading-relaxed mb-4">
-              Choosing Turkey for medical tourism means accessing world-class healthcare that combines advanced medical expertise, internationally accredited hospitals, and exceptional hospitality.
-              RevissaWay acts as your trusted connection point — coordinating every aspect of your medical travel experience with certified hospitals and licensed aesthetic or dental clinics across Turkey.
+              Many people consider Turkey for medical tourism because of its experienced clinics, modern facilities, and hospitality.
+              RevissaWay acts as your connection point — coordinating your medical travel arrangements with independent hospitals and aesthetic or dental clinics across Turkey.
             </p>
             <p className="text-gray-700 leading-relaxed mb-4">
               From your first consultation to post-treatment follow-up, every step is planned with precision and transparency. Our coordination team ensures smooth communication between you and our partner clinics, assisting with travel arrangements, accommodation options, and appointment scheduling.
             </p>
             <p className="text-gray-700 leading-relaxed">
-              RevissaWay does not provide medical treatment directly. Instead, we facilitate your access to accredited medical institutions that meet global healthcare standards, ensuring safety, quality, and peace of mind throughout your treatment journey in Turkey.
+              RevissaWay does not provide medical treatment directly. Instead, we help you contact independent medical institutions in Turkey; the treating provider is responsible for your medical care and will explain the risks and expected recovery.
             </p>
           </div>
 
@@ -98,10 +98,10 @@ export default function WhyTurkeyPage() {
               <div className="text-3xl">✓</div>
               <div>
                 <h4 className="font-semibold text-lg text-gray-900 mb-2">
-                  Accredited Partners Only
+                  Independent Providers
                 </h4>
                 <p className="text-gray-700">
-                  We work exclusively with JCI-accredited clinics and licensed medical professionals.
+                  We tell you the provider's name and location before you decide, so you can check its licences and accreditations.
                 </p>
               </div>
             </div>

@@ -156,13 +156,13 @@ export default function CosmeticSurgeryPage() {
               </p>
 
               <p className="text-gray-700 leading-relaxed">
-                One of the most valued advantages is our <strong className="text-gray-900 font-semibold">complimentary sedation hair transplant service</strong>, which ensures a completely painless and relaxed procedure.
-                Sedation allows patients to enjoy a stress-free experience while achieving <strong className="text-gray-900 font-semibold">high graft survival rates</strong> and <strong className="text-gray-900 font-semibold">natural density</strong>.
+                Some partner clinics offer <strong className="text-gray-900 font-semibold">sedation</strong> for suitable procedures, which can make the experience more comfortable.
+                Ask the clinic whether sedation is <strong className="text-gray-900 font-semibold">suitable for you</strong> and whether it is <strong className="text-gray-900 font-semibold">included in your quotation</strong>.
               </p>
 
               <p className="text-gray-700 leading-relaxed">
-                All procedures are performed in a <strong className="text-gray-900 font-semibold">fully equipped private hospital</strong>, where hygiene, safety, and professionalism meet international medical standards.
-                This approach elevates the <strong className="text-gray-900 font-semibold">hair transplant experience in Turkey</strong>, combining world-class expertise with genuine personal care — for results that look natural and last a lifetime.
+                Procedures are performed by the <strong className="text-gray-900 font-semibold">treating clinic or hospital</strong>, which is responsible for your medical care and will explain the risks and expected recovery.
+                RevissaWay adds <strong className="text-gray-900 font-semibold">personal coordination and support</strong> throughout your trip. Results vary from person to person.
               </p>
 
               
@@ -587,7 +587,7 @@ export default function CosmeticSurgeryPage() {
             </div>
             <h3 className="font-semibold text-xl mb-3">Expected Results</h3>
             <p className="text-sm text-gray-700">
-              Natural and long-lasting aesthetic outcomes achieved through professional surgical techniques.
+              Surgical techniques aimed at natural-looking results; outcomes vary from person to person.
             </p>
           </div>
         </div>
@@ -630,12 +630,12 @@ export default function CosmeticSurgeryPage() {
                     and design the optimal surgical plan tailored to your body structure and expectations.
                   </p>
                   <p className="leading-relaxed">
-                    The operation itself is performed using advanced surgical techniques in accredited facilities 
-                    to ensure natural results, precise execution, and minimal downtime with maximum safety.
+                    The operation itself is performed by the treating surgical team, which will explain 
+                    the technique, its risks and the expected recovery time.
                   </p>
                   <p className="leading-relaxed">
-                    Post-surgery, RevissaWay provides continuous support and follow-up care to help you 
-                    achieve long-lasting and satisfying aesthetic results throughout your recovery journey.
+                    After surgery, RevissaWay stays in contact and helps you communicate with the treating provider 
+                    throughout your recovery journey.
                   </p>
                 </div>
               </div>

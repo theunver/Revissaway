@@ -31,7 +31,7 @@ export default function HairTransplantPage() {
     },
     {
       question: "Will I feel pain during the procedure?",
-      answer: "No, the procedure is performed under local anesthesia, making it virtually painless. You may feel slight pressure during the procedure, but no significant pain. Some mild discomfort may occur during the recovery period."
+      answer: "The procedure is usually performed under local anesthesia, so most patients feel little pain during it. You may feel pressure, and the anesthetic injections can be uncomfortable. Some discomfort may occur during the recovery period, and experiences vary."
     },
     {
       question: "Can women also undergo hair transplant?",
@@ -69,7 +69,7 @@ export default function HairTransplantPage() {
         "Faster healing and recovery period",
         "Can be performed on various body areas",
         "Suitable for both men and women",
-        "Natural-looking, permanent results",
+        "Aims for natural-looking results",
         "One of the most commonly used methods globally",
       ],
       iconPath: "/icons/FUE.svg",
@@ -99,7 +99,7 @@ export default function HairTransplantPage() {
         "Hair follicles taken from the scalp (usually back of head)",
         "Natural-looking beard density and shape",
         "Duration depends on the number of grafts required",
-        "Permanent results when performed correctly",
+        "Transplanted hair is usually long-lasting; results vary",
         "Can be combined with mustache or goatee design",
       ],
       iconPath: "/icons/BEARD.svg",
@@ -182,7 +182,7 @@ export default function HairTransplantPage() {
             Hair Transplant in Turkey
           </h1>
           <p className="mt-6 text-lg md:text-xl text-gray-200 max-w-2xl mx-auto">
-            Restore your natural look with RevissaWay's advanced hair transplant methods and certified clinics in Turkey.
+            Explore modern hair transplant methods with partner clinics in Turkey.
           </p>
         </div>
       </section>
@@ -369,12 +369,12 @@ export default function HairTransplantPage() {
               </p>
               
               <p className="text-base sm:text-lg text-gray-700 leading-relaxed">
-                One of our key advantages is the complimentary sedation hair transplant service, providing a completely pain-free and relaxing procedure while achieving high graft survival rates and natural density.
+                Some partner clinics offer sedation for hair transplant procedures, which can make the procedure more comfortable. Ask the clinic whether sedation is suitable for you and whether it is included in your quotation.
               </p>
               
               <p className="text-base sm:text-lg text-gray-700 leading-relaxed">
-                All procedures are performed in fully equipped private hospitals that meet international medical standards.
-                RevissaWay combines world-class medical expertise with genuine personalized care, ensuring safe, natural, and long-lasting results for every patient.
+                Procedures are performed by the treating clinic or hospital, which will explain the procedure, its risks and the expected recovery.
+                RevissaWay supports you with personal coordination before and after your trip. Results vary from person to person.
               </p>
             </div>
 
@@ -498,7 +498,7 @@ export default function HairTransplantPage() {
                   </svg>
                   <div>
                     <p className="text-xs text-gray-600 font-medium">Anesthesia Type</p>
-                    <p className="text-sm font-bold text-gray-900">Local – Painless</p>
+                    <p className="text-sm font-bold text-gray-900">Local Anesthesia</p>
                   </div>
                 </div>
               </div>

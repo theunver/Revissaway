@@ -1,4 +1,4 @@
-// Global type declarations for analytics and tracking
+// Global type declarations for analytics and tracking (see components/Analytics.tsx for the privacy rules)
 
 declare global {
   interface Window {
@@ -14,4 +14,3 @@ declare global {
 }
 
 export {};
-

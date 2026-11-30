@@ -3,9 +3,11 @@
 import { useState } from "react";
 import OptimizedVideo from "@/components/OptimizedVideo";
 import { useLanguage } from "@/contexts/LanguageContext";
+import privacyRelease from "@/privacy-release.json";
+import { consentLabel } from "./consent-text";
 
 export default function Home() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [formData, setFormData] = useState({
     firstName: "",
@@ -15,6 +17,7 @@ export default function Home() {
     preferredDate: "",
     service: "",
     message: "",
+    consent: false,
   });
   const [formStatus, setFormStatus] = useState<"idle" | "submitting" | "success" | "error">("idle");
 
@@ -33,6 +36,7 @@ export default function Home() {
         body: JSON.stringify({
           ...formData,
           formType: "Consultation Request",
+          consentVersion: privacyRelease.policyVersion,
           // Spam honeypot: hidden from people, often auto-filled by bots (checked server-side).
           website: ((e.currentTarget as HTMLFormElement).elements.namedItem("website") as HTMLInputElement | null)?.value || "",
         }),
@@ -40,6 +44,8 @@ export default function Home() {
 
       if (response.ok) {
         setFormStatus("success");
+        // Conversion signal only after the server confirmed delivery; no form data is attached (see components/Analytics.tsx).
+        window.trackGA4Event?.("generate_lead", { event_category: "contact_form" });
         setFormData({
           firstName: "",
           lastName: "",
@@ -48,6 +54,7 @@ export default function Home() {
           preferredDate: "",
           service: "",
           message: "",
+          consent: false,
         });
         // Reset success message after 5 seconds
         setTimeout(() => setFormStatus("idle"), 5000);
@@ -64,7 +71,7 @@ export default function Home() {
   const services = [
     {
       title: "Hair Transplant",
-      description: "Modern techniques at internationally accredited hospitals.",
+      description: "Modern techniques at independent clinics in Turkey.",
       icon: (
         <svg className="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
@@ -165,7 +172,7 @@ export default function Home() {
     },
     {
       question: "What happens if there are complications?",
-      answer: "All medical procedures are performed at accredited partner hospitals in Turkey. Any complications are handled according to hospital protocols, and your 1-year advisor support continues.",
+      answer: "All medical procedures are performed by independent hospitals and clinics in Turkey. Any complications are managed by the treating provider according to its own protocols, and your 1-year advisor support continues.",
     },
     {
       question: "What are the cancellation/refund terms?",
@@ -173,7 +180,7 @@ export default function Home() {
     },
     {
       question: "Is there a guarantee?",
-      answer: "Treatment outcomes may vary from person to person. Our partner hospitals provide internationally accredited services, but medical results cannot be guaranteed. 1-year follow-up support is provided.",
+      answer: "Treatment outcomes vary from person to person. Medical results cannot be guaranteed, and every procedure carries risks. 1-year follow-up support is provided.",
     },
     {
       question: "Is English support available?",
@@ -328,8 +335,8 @@ export default function Home() {
               <div className="flex items-start">
                 <span className="text-[#9B7E3E] font-bold text-xl mr-3 flex-shrink-0">✔</span>
                 <div>
-                  <strong className="block text-gray-900 mb-2">Accredited Medical Partners</strong>
-                  <p className="text-sm">RevissaWay cooperates only with internationally accredited and licensed clinics, ensuring patients are connected to verified, trusted, and professional healthcare providers.</p>
+                  <strong className="block text-gray-900 mb-2">Independent Medical Partners</strong>
+                  <p className="text-sm">RevissaWay works with independent clinics and hospitals in Turkey. Before you decide, we tell you the provider's name and location so you can check its licences and accreditations.</p>
                 </div>
               </div>
             </div>
@@ -347,7 +354,7 @@ export default function Home() {
                 <span className="text-[#9B7E3E] font-bold text-xl mr-3 flex-shrink-0">✔</span>
                 <div>
                   <strong className="block text-gray-900 mb-2">Transparent and Affordable</strong>
-                  <p className="text-sm">Patients receive premium-quality care through RevissaWay's trusted network at transparent and competitive costs, often up to 70% lower than in Western countries.</p>
+                  <p className="text-sm">You receive a written quotation directly from the treating provider. Treatment costs in Turkey are often lower than in Australia; compare what each quotation includes before you decide.</p>
                 </div>
               </div>
             </div>
@@ -692,6 +699,21 @@ export default function Home() {
                 onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                 className="w-full px-4 py-3 rounded-xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-gold-500 text-black placeholder-gray-600"
               />
+            </div>
+            {/* Required consent (health information); wording pending owner approval via privacy-release.json */}
+            <div className="flex items-start gap-3">
+              <input
+                type="checkbox"
+                id="consent"
+                name="consent"
+                required
+                checked={formData.consent}
+                onChange={(e) => setFormData({ ...formData, consent: e.target.checked })}
+                className="mt-1 h-4 w-4 shrink-0 accent-[#9B7E3E]"
+              />
+              <label htmlFor="consent" className="text-sm text-gray-700 leading-relaxed">
+                {language === "tr" ? consentLabel.tr : consentLabel.en}
+              </label>
             </div>
             {formStatus === "success" && (
               <div className="bg-green-50 border border-green-200 text-green-800 px-4 py-3 rounded-xl flex items-center gap-2">

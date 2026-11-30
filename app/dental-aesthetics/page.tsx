@@ -46,7 +46,7 @@ export default function DentalAestheticsPage() {
             Dental Aesthetics
           </h1>
           <p className="mt-6 text-lg md:text-xl text-gray-200 max-w-2xl mx-auto">
-            Transform your smile with modern dental treatments at internationally accredited clinics in Turkey.
+            Explore modern dental treatments at independent dental clinics in Turkey.
           </p>
         </div>
       </section>
@@ -139,7 +139,7 @@ export default function DentalAestheticsPage() {
 
             <h3 className="text-xl font-semibold mb-2 text-gray-900">Dental Implants</h3>
             <p className="mb-4 text-gray-700">
-              Most effective solution for missing teeth with natural look, permanent result, and high success rates.
+              A common option for replacing missing teeth, designed to look natural. Your dentist will explain suitability, risks and expected lifespan.
             </p>
             <div className="grid grid-cols-3 gap-4 mb-6">
               <div className="bg-white rounded-lg p-4 text-center shadow-md hover:shadow-lg transition-shadow">
@@ -243,7 +243,7 @@ export default function DentalAestheticsPage() {
                 Each treatment is designed to enhance both function and appearance, delivering healthy and confident smiles.
               </p>
               <p className="text-gray-700 leading-relaxed">
-                From dental implants to Hollywood smiles, our accredited partners use state-of-the-art technology and proven techniques to create natural-looking, long-lasting results.
+                From dental implants to Hollywood smiles, our partner clinics use modern technology and established techniques aimed at natural-looking results.
               </p>
             </div>
 
@@ -320,7 +320,7 @@ export default function DentalAestheticsPage() {
             </div>
             <h3 className="font-semibold text-xl mb-3">Expected Results</h3>
             <p className="text-sm text-gray-700">
-              Natural-looking, long-lasting dental restorations achieved through modern techniques and materials.
+              Dental restorations aimed at a natural look, using modern techniques and materials.
             </p>
           </div>
         </div>

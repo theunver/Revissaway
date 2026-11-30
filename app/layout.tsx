@@ -5,6 +5,8 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import GlobalDisclaimer from "@/components/GlobalDisclaimer";
 import Analytics from "@/components/Analytics";
+import ConsentBanner from "@/components/ConsentBanner";
+import { ConsentProvider } from "@/contexts/ConsentContext";
 // import TranslationOverlayWrapper from "@/components/TranslationOverlayWrapper";
 import { LanguageProvider } from "@/contexts/LanguageContext";
 import { pageMetadata, SITE_URL } from "@/lib/seo";
@@ -79,9 +81,10 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
         />
-        {/* Analytics Tracking (includes Meta Pixel and GA4) */}
+        <ConsentProvider>
+        {/* Consent-first measurement (GA4, Google Ads, Meta Pixel): nothing loads before opt-in; see components/Analytics.tsx */}
         <Analytics />
-        
+
         <LanguageProvider>
           {/* Translation Overlay - TEMPORARILY DISABLED */}
           {/* <TranslationOverlayWrapper /> */}
@@ -99,7 +102,11 @@ export default function RootLayout({
 
           {/* Global Disclaimer */}
           <GlobalDisclaimer />
+
+          {/* Privacy choices (EN/TR) */}
+          <ConsentBanner />
         </LanguageProvider>
+        </ConsentProvider>
       </body>
     </html>
   );

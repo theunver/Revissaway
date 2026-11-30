@@ -73,7 +73,7 @@ export default function AboutPage() {
           <h2 className="text-4xl font-semibold mb-6">Who We Are</h2>
           <p className="text-gray-300 leading-relaxed">
             RevissaWay is an independent health tourism consultancy based in Australia, 
-            dedicated to connecting clients from Australia and New Zealand with accredited 
+            dedicated to connecting clients from Australia and New Zealand with independent 
             medical and aesthetic clinics across Turkey. We operate with transparency, 
             professionalism, and compliance — coordinating each step of the medical journey 
             through ethical partnerships. RevissaWay does not perform or advertise medical procedures; 
@@ -101,9 +101,9 @@ export default function AboutPage() {
           
           <div className="space-y-6 text-left max-w-4xl mx-auto mb-12">
             <p className="text-gray-700 text-lg leading-relaxed">
-              RevissaWay operates in close collaboration with <strong>accredited, licensed, and internationally recognized medical partners across Turkey</strong>. 
-              Each clinic is carefully selected for its <strong>high ethical standards</strong>, <strong>advanced medical technology</strong>, 
-              <strong>experienced specialists</strong>, and <strong>proven record of patient satisfaction</strong>.
+              RevissaWay operates in close collaboration with <strong>independent medical partners across Turkey</strong>. 
+              We look for clinics with <strong>ethical practices</strong>, <strong>modern medical technology</strong>, 
+              <strong>experienced specialists</strong>, and <strong>clear communication with patients</strong>.
             </p>
 
             <p className="text-gray-700 text-lg leading-relaxed">
@@ -113,10 +113,10 @@ export default function AboutPage() {
             </p>
 
             <p className="text-gray-700 text-lg leading-relaxed">
-              Our mission is to <strong>bridge clients from Australia and New Zealand</strong> with Turkey's most reputable and trusted healthcare providers, 
-              delivering a <strong>personalized, ethical, and internationally compliant medical experience</strong>. 
-              RevissaWay acts solely as an <strong>independent health tourism consultancy</strong>, partnering only with 
-              <strong>licensed and accredited healthcare institutions</strong> that meet both <strong>national and international medical standards</strong>.
+              Our mission is to <strong>bridge clients from Australia and New Zealand</strong> with independent healthcare providers in Turkey, 
+              delivering a <strong>personalized and ethical coordination experience</strong>. 
+              RevissaWay acts solely as an <strong>independent health tourism consultancy</strong>, working with 
+              <strong>independent healthcare institutions</strong> that are responsible for the <strong>medical care they provide</strong>.
             </p>
           </div>
 
@@ -125,15 +125,15 @@ export default function AboutPage() {
             <div className="p-8 border border-[#9B7E3E]/40 rounded-xl hover:scale-105 transition-all duration-300 hover:shadow-[0_0_20px_rgba(155,126,62,0.5)] text-center h-[180px] flex flex-col justify-center bg-white/80">
               <h3 className="text-2xl font-semibold text-[#9B7E3E] mb-3">Multiple Partners</h3>
               <p className="text-gray-700 text-sm">
-                Collaborating with a wide range of accredited and licensed healthcare institutions across Turkey.
+                Collaborating with more than one independent healthcare institution across Turkey.
               </p>
             </div>
             
-            {/* Column 2: Accredited Clinics */}
+            {/* Column 2: Provider details */}
             <div className="p-8 border border-[#9B7E3E]/40 rounded-xl hover:scale-105 transition-all duration-300 hover:shadow-[0_0_20px_rgba(155,126,62,0.5)] text-center h-[180px] flex flex-col justify-center bg-white/80">
-              <h3 className="text-2xl font-semibold text-[#9B7E3E] mb-3">Accredited Clinics</h3>
+              <h3 className="text-2xl font-semibold text-[#9B7E3E] mb-3">Provider Details</h3>
               <p className="text-gray-700 text-sm">
-                Partner facilities meet national licensing requirements and international accreditation standards.
+                Before you decide, we tell you the provider's name and location so you can check its credentials.
               </p>
             </div>
             
@@ -171,10 +171,10 @@ export default function AboutPage() {
                   <span className="text-white text-2xl font-bold">✓</span>
                 </div>
                 <h3 className="text-xl font-bold text-gray-900 mb-3 group-hover:text-[#9B7E3E] transition-colors">
-                  Accredited Medical Partners
+                  Independent Medical Partners
                 </h3>
                 <p className="text-gray-600 leading-relaxed">
-                  RevissaWay cooperates only with internationally accredited and licensed clinics, ensuring patients are connected to verified, trusted, and professional healthcare providers.
+                  RevissaWay works with independent clinics and hospitals in Turkey. Before you decide, we tell you the provider's name and location so you can check its licences and accreditations.
                 </p>
               </div>
             </div>
@@ -206,7 +206,7 @@ export default function AboutPage() {
                   Transparent and Affordable
                 </h3>
                 <p className="text-gray-600 leading-relaxed">
-                  Patients receive premium-quality care through RevissaWay's trusted network at transparent and competitive costs, often up to 70% lower than in Western countries.
+                  You receive a written quotation directly from the treating provider. Treatment costs in Turkey are often lower than in Australia; compare what each quotation includes before you decide.
                 </p>
               </div>
             </div>
