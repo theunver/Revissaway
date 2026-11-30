@@ -169,7 +169,7 @@ export function TermsEN() {
         11.2 Complaints about medical treatment should also be raised with the provider.
       </Para>
       <Para>
-        11.3 You can also contact Consumer Affairs Victoria or your state or territory consumer protection agency, or, in
+        11.3 You can also contact your state or territory consumer protection agency, or, in
         New Zealand, the Commerce Commission.
       </Para>
 
@@ -181,8 +181,8 @@ export function TermsEN() {
 
       <H3>13. Governing law and language</H3>
       <Para>
-        13.1 These terms are governed by the laws of Victoria, Australia. This does
-        not remove any protection you have under the mandatory laws of the place where you live.
+        13.1 These terms are subject to applicable Australian laws and any mandatory consumer protections
+        that apply where you live. This section does not exclude rights that cannot lawfully be excluded.
       </Para>
       <Para>
         13.2 These terms are available in English and Turkish. If there is any inconsistency, the English version prevails.
@@ -373,7 +373,7 @@ export function TermsTR() {
         11.2 Tıbbi tedaviye ilişkin şikayetler sağlayıcıya da iletilmelidir.
       </Para>
       <Para>
-        11.3 Ayrıca Consumer Affairs Victoria&apos;ya veya bulunduğunuz eyalet/bölgedeki tüketici koruma kurumuna, Yeni
+        11.3 Ayrıca bulunduğunuz eyalet veya bölgedeki tüketici koruma kurumuna, Yeni
         Zelanda&apos;da ise Commerce Commission&apos;a başvurabilirsiniz.
       </Para>
 
@@ -385,8 +385,8 @@ export function TermsTR() {
 
       <H3>13. Uygulanacak hukuk ve dil</H3>
       <Para>
-        13.1 Bu şartlar Victoria, Avustralya yasalarına tabidir. Bu, yaşadığınız
-        yerin emredici yasaları kapsamındaki korumaları ortadan kaldırmaz.
+        13.1 Bu şartlara uygulanabilir Avustralya yasaları ve yaşadığınız yerdeki zorunlu tüketici hakları
+        uygulanır. Bu bölüm, hukuken sınırlandırılamayan haklarınızı ortadan kaldırmaz.
       </Para>
       <Para>
         13.2 Bu şartlar İngilizce ve Türkçe olarak sunulmaktadır. Herhangi bir tutarsızlık halinde İngilizce metin esas alınır.
