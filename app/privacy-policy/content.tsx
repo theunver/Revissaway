@@ -1,22 +1,22 @@
 // Privacy Policy – DRAFT v3 for owner review (conservative wording; no solicitor review, no compliance claim).
 // EN = patient-facing text of the draft; internal notes are not shown. Every unresolved item is a
-// <Pending> / <Proposed> marker. TR = faithful translation of the EN draft – REVIEW:legal (language + legal).
-import { ContactBox, H3, List, OList, Para, Pending, Proposed } from "@/components/legal/LegalDoc";
+// Operational statements must reflect actual practices; Preview draft remains blocked from Production.
+import { ContactBox, H3, List, OList, Para } from "@/components/legal/LegalDoc";
 
 export function PrivacyEN() {
   return (
     <>
       <H3>1. Who we are</H3>
       <Para>
-        This website is operated by <Pending>legal name, ABN and business-name registration</Pending> trading as
-        RevissaWay (&ldquo;RevissaWay&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;).
+        This website is operated by Mehmet Ali Ünver, an Australian sole trader (ABN 35 671 586 707). RevissaWay is
+        the name of this website and coordination service (&ldquo;RevissaWay&rdquo;, &ldquo;we&rdquo;, &ldquo;us&rdquo;).
       </Para>
       <Para>
         RevissaWay is a health tourism coordination service operating from Australia. We do not provide medical
         treatment. Treatment is provided by independent healthcare providers (clinics and hospitals) in Türkiye. We work
         with more than one independent provider.
       </Para>
-      <Para>Privacy contact (postal address: <Pending>postal address, if any</Pending>):</Para>
+      <Para>For privacy enquiries, contact us by email or WhatsApp:</Para>
       <ContactBox />
       <Para>
         This policy explains how we handle personal information. We aim to handle it in line with the Australian Privacy
@@ -87,7 +87,7 @@ export function PrivacyEN() {
         <li>
           <strong>Google</strong> – email. Enquiries submitted through our website form are sent by email using
           Google&apos;s Gmail service to our business inbox (revissaway@gmail.com).{" "}
-          <Pending>sending email account and who can access it</Pending> Also Google Analytics and Google Ads (only if you
+          The business owner manages access to this inbox. We also use Google Analytics and Google Ads (only if you
           allow them), YouTube video players and Google Fonts (see section 6).
         </li>
         <li>
@@ -98,7 +98,7 @@ export function PrivacyEN() {
           <strong>Meta Platforms</strong> – the Meta Pixel (only if you allow advertising measurement) and{" "}
           <strong>WhatsApp</strong>. When you
           message us on WhatsApp, your messages and photographs are handled by WhatsApp and stored on the device(s) we
-          use for WhatsApp. <Pending>devices used and whether chat backups are enabled</Pending>
+          use for WhatsApp. WhatsApp may also store information in backups depending on the account and device settings.
         </li>
       </List>
 
@@ -169,7 +169,7 @@ export function PrivacyEN() {
         <li>
           Our pages embed <strong>YouTube</strong> videos, and a muted video plays automatically on our home page. When a
           YouTube player loads, YouTube (Google) may set cookies and collect information about your device and viewing.{" "}
-          <Pending>whether to switch the players to YouTube&apos;s privacy-enhanced mode</Pending>
+          At present the embedded players use youtube.com.
         </li>
         <li>
           Our website loads a font from <strong>Google Fonts</strong>, so Google receives your IP address and browser
@@ -180,14 +180,14 @@ export function PrivacyEN() {
 
       <H3>7. Storage, security and retention</H3>
       <Para>
-        Your information is held in our email account and in our WhatsApp conversations{" "}
-        <Pending>any other storage locations</Pending>. We protect it with the measures described in our internal data
-        handling procedure, including <Pending>only the security measures actually in place at publication</Pending>.
+        Enquiries are received in our Gmail inbox, and WhatsApp messages are handled within WhatsApp. Email, messaging
+        and website-hosting providers may process information needed to deliver their services. We take reasonable
+        steps to limit access and protect personal information, although no online system is completely secure.
       </Para>
       <Para>
-        Retention: <Pending>retention period undecided – subject to legal and operational review</Pending>. When we no
-        longer need information, we delete it, including photographs and messages in WhatsApp, in line with our
-        retention schedule.
+        We keep personal information only for as long as reasonably needed to handle your enquiry, coordinate any
+        requested services, meet applicable recordkeeping obligations or resolve disputes. When information is no
+        longer needed, we take reasonable steps to delete or de-identify it, subject to legal retention duties.
       </Para>
 
       <H3>8. Access, correction and deletion</H3>
@@ -234,15 +234,15 @@ export function PrivacyTR() {
     <>
       <H3>1. Biz kimiz</H3>
       <Para>
-        Bu web sitesi, RevissaWay adıyla faaliyet gösteren <Pending>yasal ad, ABN ve iş adı kaydı</Pending>{" "}
-        (&ldquo;RevissaWay&rdquo;, &ldquo;biz&rdquo;) tarafından işletilmektedir.
+        Bu web sitesi, Avustralya&apos;da şahıs işletmesi sahibi Mehmet Ali Ünver (ABN 35 671 586 707) tarafından
+        işletilmektedir. RevissaWay, web sitesinin ve koordinasyon hizmetinin adıdır (&ldquo;RevissaWay&rdquo;, &ldquo;biz&rdquo;).
       </Para>
       <Para>
         RevissaWay, Avustralya&apos;dan faaliyet gösteren bir sağlık turizmi koordinasyon hizmetidir. Tıbbi tedavi
         sunmayız. Tedavi, Türkiye&apos;deki bağımsız sağlık hizmeti sağlayıcıları (klinikler ve hastaneler) tarafından
         verilir. Birden fazla bağımsız sağlayıcıyla çalışırız.
       </Para>
-      <Para>Gizlilik iletişimi (posta adresi: <Pending>varsa posta adresi</Pending>):</Para>
+      <Para>Gizlilik konularında bize e-posta veya WhatsApp üzerinden ulaşabilirsiniz:</Para>
       <ContactBox />
       <Para>
         Bu politika, kişisel bilgileri nasıl işlediğimizi açıklar. Bilgileri 1988 tarihli Avustralya Gizlilik Yasası&apos;ndaki
@@ -317,8 +317,8 @@ export function PrivacyTR() {
         <li>
           <strong>Google</strong> – e-posta. Web sitemizdeki form üzerinden gönderilen talepler, Google&apos;ın Gmail
           hizmeti kullanılarak iş e-posta kutumuza (revissaway@gmail.com) e-postayla iletilir.{" "}
-          <Pending>gönderen e-posta hesabı ve bu hesaba kimlerin erişebildiği</Pending> Ayrıca Google Analytics ve Google
-          Ads (yalnızca izin verirseniz), YouTube video oynatıcıları ve Google Fonts (bkz. 6. bölüm).
+          Bu e-posta hesabına erişimi işletme sahibi yönetir. Ayrıca Google Analytics ve Google Ads (yalnızca izin
+          verirseniz), YouTube video oynatıcıları ve Google Fonts kullanıyoruz (bkz. 6. bölüm).
         </li>
         <li>
           <strong>Formspree Inc.</strong> – ayrı danışmanlık sayfamızdaki formu kullanırsanız, form Formspree tarafından
@@ -329,7 +329,7 @@ export function PrivacyTR() {
           <strong>WhatsApp</strong>. Bize
           WhatsApp üzerinden mesaj gönderdiğinizde, mesajlarınız ve fotoğraflarınız WhatsApp tarafından işlenir ve
           WhatsApp için kullandığımız cihaz(lar)da saklanır.{" "}
-          <Pending>kullanılan cihazlar ve sohbet yedeklemesinin açık olup olmadığı</Pending>
+          WhatsApp, hesap ve cihaz ayarlarına bağlı olarak bilgileri yedeklemelerde de saklayabilir.
         </li>
       </List>
 
@@ -403,7 +403,7 @@ export function PrivacyTR() {
           Sayfalarımızda <strong>YouTube</strong> videoları yer alır ve ana sayfamızda sessiz bir video otomatik oynar. Bir
           YouTube oynatıcısı yüklendiğinde YouTube (Google) çerez yerleştirebilir ve cihazınız ile izlemeniz hakkında bilgi
           toplayabilir.{" "}
-          <Pending>oynatıcıların YouTube&apos;un gizlilik artırılmış moduna geçirilip geçirilmeyeceği</Pending>
+          Gömülü oynatıcılar şu anda youtube.com alan adını kullanır.
         </li>
         <li>
           Web sitemiz <strong>Google Fonts</strong>&apos;tan bir yazı tipi yükler; bu nedenle sayfalarımız yüklenirken
@@ -414,15 +414,16 @@ export function PrivacyTR() {
 
       <H3>7. Saklama, güvenlik ve saklama süresi</H3>
       <Para>
-        Bilgileriniz e-posta hesabımızda ve WhatsApp konuşmalarımızda tutulur{" "}
-        <Pending>varsa diğer saklama yerleri</Pending>. Bilgilerinizi iç veri işleme prosedürümüzde açıklanan
-        önlemlerle koruruz; bunlar arasında{" "}
-        <Pending>yalnızca yayın tarihinde fiilen uygulanan güvenlik önlemleri</Pending> yer alır.
+        Talepler Gmail gelen kutumuza ulaşır; WhatsApp mesajları WhatsApp üzerinden işlenir. E-posta, mesajlaşma ve
+        web sitesi barındırma sağlayıcıları, hizmetlerini sunmak için gerekli bilgileri işleyebilir. Kişisel
+        bilgilere erişimi sınırlamak ve bilgileri korumak için makul önlemler alırız; ancak hiçbir çevrimiçi
+        sistem tamamen güvenli değildir.
       </Para>
       <Para>
-        Saklama süresi:{" "}
-        <Pending>saklama süresi belirlenmedi – hukuki ve operasyonel incelemeye tabidir</Pending>. Artık ihtiyaç
-        duymadığımız bilgileri, WhatsApp&apos;taki fotoğraflar ve mesajlar dahil, saklama planımıza uygun olarak sileriz.
+        Kişisel bilgileri yalnızca talebinizi ele almak, istediğiniz hizmetleri koordine etmek, uygulanabilir kayıt
+        tutma yükümlülüklerini yerine getirmek veya uyuşmazlıkları çözmek için makul ölçüde gerekli olduğu sürece
+        saklarız. Bilgilere artık ihtiyaç kalmadığında, yasal saklama yükümlülüklerine tabi olarak bunları silmek
+        veya kimliksizleştirmek için makul adımlar atarız.
       </Para>
 
       <H3>8. Erişim, düzeltme ve silme</H3>
