@@ -53,7 +53,7 @@ const translations = {
     'footer.address': 'ADDRESS',
     'footer.phone': 'PHONE',
     'footer.email': 'EMAIL',
-    'footer.copyright': '© 2025 RevissaWay | All rights reserved.',
+    'footer.copyright': '© 2026 RevissaWay | ABN 35 671 586 707 | All rights reserved.',
     
     // Home Page
     'home.hero.title': 'Your Bridge to Hair & Aesthetic Experts in Turkey',
@@ -137,7 +137,7 @@ const translations = {
     'footer.address': 'ADRES',
     'footer.phone': 'TELEFON',
     'footer.email': 'E-POSTA',
-    'footer.copyright': '© 2025 RevissaWay | Tüm hakları saklıdır.',
+    'footer.copyright': '© 2026 RevissaWay | ABN 35 671 586 707 | Tüm hakları saklıdır.',
     
     // Home Page
     'home.hero.title': 'Türkiye\'deki Saç ve Estetik Uzmanlarına Köprünüz',
@@ -221,7 +221,7 @@ const translations = {
     'footer.address': 'ADRESSE',
     'footer.phone': 'TÉLÉPHONE',
     'footer.email': 'E-MAIL',
-    'footer.copyright': '© 2025 RevissaWay | Tous droits réservés.',
+    'footer.copyright': '© 2026 RevissaWay | ABN 35 671 586 707 | Tous droits réservés.',
     
     // Home Page
     'home.hero.title': 'Votre pont vers les experts en cheveux et esthétique en Turquie',
@@ -305,7 +305,7 @@ const translations = {
     'footer.address': 'DIRECCIÓN',
     'footer.phone': 'TELÉFONO',
     'footer.email': 'CORREO',
-    'footer.copyright': '© 2025 RevissaWay | Todos los derechos reservados.',
+    'footer.copyright': '© 2026 RevissaWay | ABN 35 671 586 707 | Todos los derechos reservados.',
     
     // Home Page
     'home.hero.title': 'Tu puente hacia expertos en cabello y estética en Turquía',
